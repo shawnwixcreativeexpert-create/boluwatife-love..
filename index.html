@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Love, Boluwatife ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Georgia', serif;
+  background: linear-gradient(135deg, #ffb6c1, #ff4d6d, #ffccd5);
+  color: #8b0035;
+  min-height: 100vh;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.container {
+  width: 90%;
+  max-width: 750px;
+  margin: 50px auto;
+  padding: 35px 22px;
+  background: rgba(255,255,255,0.88);
+  border-radius: 25px;
+  box-shadow: 0 10px 35px rgba(120,0,40,0.2);
+  position: relative;
+  z-index: 2;
+}
+
+h1 {
+  font-size: clamp(2rem, 7vw, 3.5rem);
+  margin: 20px 0;
+  color: #e6004c;
+}
+
+.rose {
+  font-size: 65px;
+  margin: 20px;
+  animation: heartbeat 1.5s infinite;
+}
+
+.subtitle {
+  font-size: 19px;
+  line-height: 1.7;
+  margin: 20px 0;
+}
+
+.letter {
+  background: #fff0f3;
+  border-radius: 18px;
+  padding: 25px;
+  margin-top: 30px;
+  line-height: 1.9;
+  font-size: 17px;
+}
+
+button {
+  margin-top: 25px;
+  padding: 16px 28px;
+  border: none;
+  border-radius: 30px;
+  background: #e6004c;
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ad0039;
+  transform: scale(1.06);
+}
+
+#surprise {
+  display: none;
+  margin-top: 25px;
+  font-size: 22px;
+  color: #e6004c;
+  line-height: 1.7;
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  animation: float 7s linear infinite;
+  pointer-events: none;
+  z-index: 1;
+}
+
+footer {
+  margin-top: 35px;
+  font-size: 15px;
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0) rotate(0);
+    opacity: 0;
+  }
+  15% { opacity: 1; }
+  100% {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="rose">🌹❤️🌹</div>
+
+  <h1>I Love You, Boluwatife ❤️</h1>
+
+  <p class="subtitle">
+    My beautiful Boluwatife,<br>
+    You are one of the sweetest gifts life has given me.
+    Every moment with you is special.
+  </p>
+
+  <div class="letter">
+    <h2>💌 A Letter For You</h2>
+
+    <p>
+      My Dearest Boluwatife,
+      <br><br>
+      I created this little website just for you.
+      I want you to know how special you are to me.
+      Your smile brightens my world, and your presence
+      makes my days more beautiful.
+      <br><br>
+      No matter what happens, I want you to always
+      remember that you are loved, appreciated,
+      and treasured.
+      <br><br>
+      You deserve happiness, beautiful memories,
+      and all the love in the world.
+      <br><br>
+      Forever sending you love. ❤️
+      <br><br>
+      Yours lovingly,<br>
+      <strong>Moyosore ❤️</strong>
+    </p>
+  </div>
+
+  <button onclick="showLove()">
+    Click For A Surprise ❤️
+  </button>
+
+  <div id="surprise">
+    💖 You are my favourite person! 💖
+    <br>
+    I love you, Boluwatife! 🌹
+    <br>
+    <span style="font-size:40px">😘💕💍</span>
+  </div>
+
+  <footer>
+    Made with endless love by Moyosore ❤️
+  </footer>
+
+</div>
+
+<script>
+function showLove() {
+  document.getElementById("surprise").style.display = "block";
+}
+
+function createHeart() {
+  const heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = ["❤️", "💕", "💗", "💖", "🌹"][
+    Math.floor(Math.random() * 5)
+  ];
+
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.fontSize = (15 + Math.random() * 25) + "px";
+  heart.style.animationDuration = (4 + Math.random() * 5) + "s";
+
+  document.body.appendChild(heart);
+
+  setTimeout(() => heart.remove(), 9000);
+}
+
+setInterval(createHeart, 500);
+</script>
+
+</body>
+</html>
