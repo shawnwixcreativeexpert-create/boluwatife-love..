@@ -1,0 +1,258 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forever Yours, Boluwatife ❤️</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: linear-gradient(135deg, #21000d, #75002e, #e6004c);
+  color: white;
+  min-height: 100vh;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.container {
+  width: 90%;
+  max-width: 760px;
+  margin: 45px auto;
+  padding: 35px 22px;
+  background: rgba(255,255,255,0.10);
+  border: 1px solid rgba(255,255,255,0.3);
+  border-radius: 28px;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 15px 50px rgba(0,0,0,0.3);
+  position: relative;
+  z-index: 2;
+}
+
+.top {
+  font-size: 65px;
+  animation: pulse 2s infinite;
+}
+
+h1 {
+  color: #ffb3c6;
+  font-size: clamp(32px, 7vw, 55px);
+  margin: 20px 0;
+  text-shadow: 0 0 20px #ff4d79;
+}
+
+.subtitle {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #ffe5ec;
+}
+
+.divider {
+  width: 100px;
+  height: 3px;
+  background: #ff8fab;
+  margin: 25px auto;
+  border-radius: 10px;
+}
+
+.card {
+  background: rgba(255,255,255,0.12);
+  padding: 28px 20px;
+  border-radius: 22px;
+  margin-top: 25px;
+  line-height: 2;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.card h2 {
+  color: #ffb3c6;
+  margin-bottom: 18px;
+}
+
+button {
+  margin-top: 30px;
+  padding: 16px 32px;
+  background: linear-gradient(45deg, #ff4d79, #ff8fab);
+  border: none;
+  border-radius: 50px;
+  color: #4b0020;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 5px 25px rgba(255,100,150,0.4);
+  transition: .3s;
+}
+
+button:hover {
+  transform: scale(1.08);
+}
+
+#surprise {
+  display: none;
+  margin-top: 30px;
+  padding: 25px;
+  background: rgba(255,255,255,0.15);
+  border-radius: 20px;
+  color: #fff0f5;
+  font-size: 21px;
+  line-height: 1.8;
+  animation: appear 1s ease;
+}
+
+footer {
+  margin-top: 35px;
+  color: #ffd6e0;
+  font-size: 14px;
+}
+
+.petal {
+  position: fixed;
+  top: -30px;
+  pointer-events: none;
+  z-index: 1;
+  animation: fall linear forwards;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(720deg);
+    opacity: 0;
+  }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="top">❤️</div>
+
+  <h1>My Forever Love</h1>
+
+  <p class="subtitle">
+    A special little world created for
+    <br>
+    <strong>My Beautiful Boluwatife 🌹</strong>
+  </p>
+
+  <div class="divider"></div>
+
+  <p class="subtitle">
+    If I could give you one thing in life,
+    I would give you the ability to see yourself
+    through my eyes. Then you would know
+    how special you are to me.
+  </p>
+
+  <div class="card">
+    <h2>💌 My Love Letter</h2>
+
+    <p>
+      Dear Boluwatife,
+      <br><br>
+
+      From the moment you became part of my life,
+      you brought something beautiful into my world.
+      <br><br>
+
+      Your smile is precious, your happiness matters,
+      and your presence means more than words can explain.
+      <br><br>
+
+      I may not always have the perfect words,
+      but I want you to know that you are someone
+      I truly cherish.
+      <br><br>
+
+      May we continue creating beautiful memories,
+      sharing laughter, and giving each other reasons
+      to smile.
+      <br><br>
+
+      You are special today, tomorrow and always.
+      <br><br>
+
+      With all my love,
+      <br>
+      <strong>Moyosore ❤️</strong>
+    </p>
+  </div>
+
+  <button onclick="openHeart()">
+    Open My Heart 💖
+  </button>
+
+  <div id="surprise">
+    <h2>🌹 A Little Surprise 🌹</h2>
+
+    Boluwatife, you are amazing!
+    <br><br>
+    You deserve every beautiful thing
+    this world has to offer.
+    <br><br>
+    I LOVE YOU ❤️
+    <br><br>
+    Forever yours, Moyosore.
+    <div style="font-size:45px">💍💕😘</div>
+  </div>
+
+  <footer>
+    Designed with love, just for you.
+    <br>
+    © 2027 Moyosore ❤️
+  </footer>
+
+</div>
+
+<script>
+function openHeart() {
+  document.getElementById("surprise").style.display = "block";
+}
+
+function createPetal() {
+  const petal = document.createElement("div");
+  petal.className = "petal";
+
+  const flowers = ["🌹", "💗", "💕", "❤️", "🌸"];
+
+  petal.innerHTML =
+    flowers[Math.floor(Math.random() * flowers.length)];
+
+  petal.style.left = Math.random() * 100 + "vw";
+  petal.style.fontSize = (15 + Math.random() * 20) + "px";
+  petal.style.animationDuration = (5 + Math.random() * 5) + "s";
+
+  document.body.appendChild(petal);
+
+  setTimeout(() => petal.remove(), 10000);
+}
+
+setInterval(createPetal, 450);
+</script>
+
+</body>
+</html>
